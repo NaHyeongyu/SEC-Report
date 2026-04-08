@@ -1,0 +1,120 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css");
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #f5f7fa;
+  --bg-secondary: #eef2f7;
+
+  --card-bg: #ffffff;
+  --card-border: #e5eaf0;
+  --card-hover: #f9fbfd;
+
+  --brand-primary: #2563eb;
+  --brand-accent: #3b82f6;
+
+  --signal-new: #16a34a;
+  --signal-up: #22c55e;
+  --signal-down: #f59e0b;
+  --signal-exit: #dc2626;
+
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+
+  --table-head: #f8fafc;
+  --row-hover: #f1f5f9;
+
+  --bg-primary-rgb: 245 247 250;
+  --bg-secondary-rgb: 238 242 247;
+  --card-bg-rgb: 255 255 255;
+  --card-border-rgb: 229 234 240;
+  --card-hover-rgb: 249 251 253;
+  --brand-primary-rgb: 37 99 235;
+  --brand-accent-rgb: 59 130 246;
+  --signal-new-rgb: 22 163 74;
+  --signal-up-rgb: 34 197 94;
+  --signal-down-rgb: 245 158 11;
+  --signal-exit-rgb: 220 38 38;
+  --text-primary-rgb: 15 23 42;
+  --text-secondary-rgb: 51 65 85;
+  --text-muted-rgb: 100 116 139;
+  --table-head-rgb: 248 250 252;
+  --row-hover-rgb: 241 245 249;
+
+  --font-latin: "Noto Sans", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-korean: "Pretendard Variable", "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-numeric: "Inter", "Noto Sans", "SF Pro Text", "Segoe UI", Arial, sans-serif;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-latin);
+  letter-spacing: -0.002em;
+}
+
+html:lang(ko) body {
+  font-family: var(--font-korean);
+  letter-spacing: -0.004em;
+}
+
+html:lang(en) body {
+  font-family: var(--font-latin);
+}
+
+table thead th {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.8125rem;
+}
+
+.numeric {
+  font-family: var(--font-numeric);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+table :is(th.text-right, td.text-right) {
+  font-family: var(--font-numeric);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+table thead tr {
+  background-color: var(--table-head);
+}
+
+table tbody tr:hover {
+  background-color: var(--row-hover);
+}
+
+.text-xs {
+  font-size: 0.8125rem;
+  line-height: 1.2rem;
+}
+
+@keyframes global-loading-slide {
+  0% {
+    transform: translateX(-120%);
+  }
+  50% {
+    transform: translateX(120%);
+  }
+  100% {
+    transform: translateX(320%);
+  }
+}
+
+.global-loading-bar {
+  animation: global-loading-slide 1.1s ease-in-out infinite;
+}
